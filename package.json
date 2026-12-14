@@ -199,10 +199,10 @@
     "node": ">=18"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "@rollup/plugin-alias": "^6.0.0",
     "@rollup/plugin-commonjs": "^29.0.3",
-    "@rollup/plugin-node-resolve": "16.0.3",
+    "@rollup/plugin-node-resolve": "16.1.0",
     "@rollup/plugin-terser": "^1.0.0",
     "@rollup/plugin-typescript": "^12.1.4",
     "@types/jquery": "^4.0.1",
@@ -215,7 +215,7 @@
     "postcss-cli": "^12.0.0",
     "postcss-import": "^17.0.0",
     "prettier": "^3.8.3",
-    "puppeteer": "26.0.0",
+    "puppeteer": "26.1.0",
     "rollup": "^4.61.1",
     "rollup-plugin-copy": "^3.5.0",
     "rollup-plugin-esbuild": "^6.2.1",
