@@ -206,7 +206,7 @@
     "@rollup/plugin-terser": "^1.0.0",
     "@rollup/plugin-typescript": "^12.1.4",
     "@types/jquery": "^4.0.1",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "cpy-cli": "^7.0.0",
     "cssnano": "^9.0.0",
