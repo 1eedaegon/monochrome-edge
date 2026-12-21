@@ -199,7 +199,7 @@
     "node": ">=18"
   },
   "devDependencies": {
-    "@playwright/test": "1.66.0",
+    "@playwright/test": "1.66.1",
     "@rollup/plugin-alias": "^6.0.0",
     "@rollup/plugin-commonjs": "^29.0.3",
     "@rollup/plugin-node-resolve": "16.1.0",
@@ -215,7 +215,7 @@
     "postcss-cli": "^12.0.0",
     "postcss-import": "^17.0.0",
     "prettier": "^3.8.3",
-    "puppeteer": "26.1.0",
+    "puppeteer": "26.3.0",
     "rollup": "^4.61.1",
     "rollup-plugin-copy": "^3.5.0",
     "rollup-plugin-esbuild": "^6.2.1",
